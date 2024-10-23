@@ -2,7 +2,7 @@
 <p style="text-align: justify;">&nbsp;</p>
 <p style="text-align: justify;">It not only improves the parking experience itself but, at the same time, it removes vehicles from parking lots. This is why businesses should adopt a&nbsp;<strong>parking</strong>&nbsp;<strong>guidance system</strong>&nbsp;to enjoy the following benefits.&nbsp;</p>
 <p style="text-align: justify;">&nbsp;</p>
-<p style="text-align: center;"><img src="https://cdn-ilbcedn.nitrocdn.com/lAsXYmSYoniDejKLanpcrkeCJZcCpOsW/assets/images/optimized/rev-7d909c1/automatesindia.com/wp-content/uploads/2024/02/pgs.png" alt="" width="350" /></p>
+<p style="text-align: center;"><img src="http://justpaste.me/upload/20241023/3530-492ae548fa4f45e6fd596ebfa676/B.PNG" alt="" /></p>
 <p style="text-align: justify;">&nbsp;</p>
 <h2 style="text-align: justify;">Improves Customer Experience</h2>
 <p style="text-align: justify;">One of the main goals of implementing&nbsp;<strong>a Parking Guidance System i</strong>s to enhance customer satisfaction. Drivers do not need to waste their time looking for an empty parking space in the compound. It guides them where to park their cars which eliminates the inconveniences that people have when they are looking for vacant parking spaces.</p>
@@ -27,7 +27,7 @@
 <h2 style="text-align: justify;">Environmentally Friendly</h2>
 <p style="text-align: justify;">Not only is a<strong>&nbsp;Parking Guidance System&nbsp;</strong>profitable when established, but it is also friendly to the climate. This is because, through use of the system, time spent in search of a parking space is greatly reduced; thus, less energy is burnt by the cars, reducing carbon emissions.</p>
 <p style="text-align: justify;">&nbsp;</p>
-<p style="text-align: center;"><img src="https://cdn-ilbcedn.nitrocdn.com/lAsXYmSYoniDejKLanpcrkeCJZcCpOsW/assets/images/optimized/rev-7d909c1/automatesindia.com/wp-content/uploads/2024/03/pms.png" alt="" width="350" /></p>
+<p style="text-align: center;"><img src="http://justpaste.me/upload/20241023/3530-492ae548fa4f45e6fd596ebfa676/A.PNG" alt="" /></p>
 <p style="text-align: justify;">&nbsp;</p>
 <p style="text-align: justify;">This corresponds with the current global trends of calling for enhanced sustainability in the operation of various companies. Your facility can help to decrease the overall emission while at the same time providing a more effective parking experience.</p>
 <p style="text-align: justify;">&nbsp;</p>
